@@ -1,0 +1,85 @@
+{
+  "best_model_name": "XGBoost",
+  "selection_method": "forced",
+  "recall_ranked_winner": "AdaBoost",
+  "best_params": {
+    "subsample": 0.7,
+    "n_estimators": 300,
+    "max_depth": 7,
+    "learning_rate": 0.2
+  },
+  "feature_names": [
+    "num__Air temperature [K]",
+    "num__Process temperature [K]",
+    "num__Rotational speed [rpm]",
+    "num__Torque [Nm]",
+    "num__Tool wear [min]",
+    "num__Temperature difference [K]",
+    "num__Power [W]",
+    "num__Tool wear rate",
+    "num__Strain index",
+    "num__Speed-Torque ratio",
+    "cat__Type_H",
+    "cat__Type_L",
+    "cat__Type_M"
+  ],
+  "before_tuning_metrics": {
+    "Accuracy": 0.98,
+    "Precision": 0.6707317073170732,
+    "Recall": 0.8088235294117647,
+    "F1 Score": 0.7333333333333333,
+    "ROC AUC": 0.9842969796614298,
+    "CV Recall (mean)": 0.9936603072131023,
+    "CV Recall (std)": 0.0017062282721349669,
+    "Training Time (s)": 0.20103788299991265,
+    "Prediction Time (s)": 0.004044480000061412
+  },
+  "after_tuning_metrics": {
+    "Accuracy": 0.9815,
+    "Precision": 0.6867469879518072,
+    "Recall": 0.8382352941176471,
+    "F1 Score": 0.7549668874172185,
+    "ROC AUC": 0.9813740713676775,
+    "CV Recall (mean)": 0.9944365038495837,
+    "CV Recall (std)": 0.0006599375360803524,
+    "Training Time (s)": 0.6283637650000173,
+    "Prediction Time (s)": 0.01105937600004836
+  },
+  "confusion_matrix": [
+    [
+      1906,
+      26
+    ],
+    [
+      11,
+      57
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.9942618675013041,
+      "recall": 0.9865424430641822,
+      "f1-score": 0.9903871135359834,
+      "support": 1932.0
+    },
+    "1": {
+      "precision": 0.6867469879518072,
+      "recall": 0.8382352941176471,
+      "f1-score": 0.7549668874172185,
+      "support": 68.0
+    },
+    "accuracy": 0.9815,
+    "macro avg": {
+      "precision": 0.8405044277265556,
+      "recall": 0.9123888685909146,
+      "f1-score": 0.8726770004766009,
+      "support": 2000.0
+    },
+    "weighted avg": {
+      "precision": 0.9838063615966212,
+      "recall": 0.9815,
+      "f1-score": 0.9823828258479453,
+      "support": 2000.0
+    }
+  }
+}
